@@ -22,6 +22,9 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [nullthrix/AgentsAllTheThings](https://github.com/nullthrix/AgentsAllTheThings) — AI-assisted bug bounty agent kit for OpenCode with a persistent knowledge system, prompts, MCP configuration and skills. _(Added 2026-12-18)_
 - [harpelabs/triage-skill](https://github.com/harpelabs/triage-skill) — Proof-first triage skill for red team, pentest and bug bounty reports: every claim is marked PROVEN, DISPROVEN or UNPROVEN and backed by an artifact. _(Added 2026-12-18)_
 - [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit) — Upgrade kit for the ARTEX offensive agent framework: skills, custom tools, MCP presets, hardening rules and stealth profiles. _(Added 2026-12-19)_
+- [Limbo0x01/osm](https://github.com/Limbo0x01/osm) — Terminal AI agent for bug bounty, pentesting and CTF work, written in Go: sandboxed commands, any local or API model, and findings checked against real command output. _(Added 2026-12-22)_
+- [Gabson0x/offsec-browser](https://github.com/Gabson0x/offsec-browser) — Chrome/Chromium MCP server that lets an AI agent drive a real browser for runtime proof-of-concept testing: request tampering, cookie control, request replay and XSS reflection probes. _(Added 2026-12-22)_
+- [Tbench-AI/redbox](https://github.com/Tbench-AI/redbox) — MCP security firewall and tool-definition lockfile (redbox.lock) for coding agents, with a SARIF scanner and an 8-vector sandbox red-team benchmark. _(Added 2026-12-22)_
 
 ## Offensive Security & Exploitation
 
@@ -30,6 +33,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [jonrazta89/1Root-S26](https://github.com/jonrazta89/1Root-S26) — Samsung Galaxy rooting app bundling two exploit paths, CVE-2026-98260 and CVE-2026-99491, with per-firmware profiles. _(Added 2026-12-19)_
 - [x86byte/HostFall](https://github.com/x86byte/HostFall) — Public guest-to-host VM escape PoC against stock QEMU 10.2.1 on Ubuntu 26.04.1, chaining CVE-2026-18204, CVE-2026-144214 and a virtio-gpu reset use-after-free. _(Added 2026-12-20)_
 - [MaherAzzouzi/apple-altitude-0](https://github.com/MaherAzzouzi/apple-altitude-0) — macOS local privilege escalation exploit for CVE-2026-112445, a permissions issue fixed in macOS Golden Gate 27.2, Sequoia 15.8.4 and Tahoe 26.7.4. _(Added 2026-12-21)_
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) — Local AI pentest harness that reviews source code and pentests authorized web apps in a Docker sandbox, with a second agent verifying each finding. _(Added 2026-12-22)_
 
 ## Detection, Defense & Hardening
 
@@ -37,12 +41,15 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [Opsek/osk-device-hardening](https://github.com/Opsek/osk-device-hardening) — Open-source app that scans and hardens security settings on macOS, Linux and Windows devices. _(Added 2026-12-18)_
 - [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard) — Lightweight ransomware detection and response (EDR) for Windows and macOS, written in Rust: process, network and file monitoring, honeypot bait files and MalwareBazaar hash checks. _(Added 2026-12-20)_
 - [ferlosec/haveibeenartexed](https://github.com/ferlosec/haveibeenartexed) — Read-only triage tool that checks indicators, web server logs and IIS hosts for ARTEX agentic-intrusion traces, merging attributed public IOC feeds into one scored verdict. _(Added 2026-12-21)_
+- [skyhook-io/redact](https://github.com/skyhook-io/redact) — Go library and CLI that redacts passwords, API keys and tokens from logs, JSON and Kubernetes YAML before they reach an AI agent or a ticket. _(Added 2026-12-22)_
+- [peakoss/tenken](https://github.com/peakoss/tenken) — Security and architecture linter for Go, aimed at Laravel Go apps, that runs as a test and flags missing authorization, mass assignment, exposed secrets and weak cryptography. _(Added 2026-12-22)_
 
 ## Reverse Engineering & Hardware / RF
 
 - [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) — Software-defined LTE on a $5 ESP32-S3 using its Wi-Fi radio, with a SoftSIM, IP sockets and a receive-only cell scanner. _(Added 2026-12-19)_
 - [bl4ckr0ss3/emu-mcp](https://github.com/bl4ckr0ss3/emu-mcp) — MCP server for dynamic CPU emulation and tracing with Unicorn, Capstone, LIEF and an IDA Pro bridge, aimed at malware unpacking and reverse engineering. _(Added 2026-12-20)_
 - [ESP-DECT/esp-dect](https://github.com/ESP-DECT/esp-dect) — DECT base station implemented on a $5 ESP32-S3 by driving its Wi-Fi radio as an SDR; a cordless handset can register and place calls. Experimental and not type-approved. _(Added 2026-12-21)_
+- [zhiyi7/bluekey](https://github.com/zhiyi7/bluekey) — Open-source hardware security key compatible with YubiKey 5C, built on an ESP32-S3 or RP2350, supporting passkeys, U2F, TOTP, PIV/OpenPGP and USB OTP. _(Added 2026-12-22)_
 
 ## Threat Intel & IOCs
 
