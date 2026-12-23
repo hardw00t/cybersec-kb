@@ -25,6 +25,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [Limbo0x01/osm](https://github.com/Limbo0x01/osm) — Terminal AI agent for bug bounty, pentesting and CTF work, written in Go: sandboxed commands, any local or API model, and findings checked against real command output. _(Added 2026-12-22)_
 - [Gabson0x/offsec-browser](https://github.com/Gabson0x/offsec-browser) — Chrome/Chromium MCP server that lets an AI agent drive a real browser for runtime proof-of-concept testing: request tampering, cookie control, request replay and XSS reflection probes. _(Added 2026-12-22)_
 - [Tbench-AI/redbox](https://github.com/Tbench-AI/redbox) — MCP security firewall and tool-definition lockfile (redbox.lock) for coding agents, with a SARIF scanner and an 8-vector sandbox red-team benchmark. _(Added 2026-12-22)_
+- [specular-org/Specular](https://github.com/specular-org/Specular) — Agentic bug-finding tool that scales TLA+ formal specifications to uncover deep bugs in systems code (arXiv:2607.25333), with recent IronTLA support. _(Added 2026-12-23)_
 
 ## Offensive Security & Exploitation
 
@@ -43,6 +44,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [ferlosec/haveibeenartexed](https://github.com/ferlosec/haveibeenartexed) — Read-only triage tool that checks indicators, web server logs and IIS hosts for ARTEX agentic-intrusion traces, merging attributed public IOC feeds into one scored verdict. _(Added 2026-12-21)_
 - [skyhook-io/redact](https://github.com/skyhook-io/redact) — Go library and CLI that redacts passwords, API keys and tokens from logs, JSON and Kubernetes YAML before they reach an AI agent or a ticket. _(Added 2026-12-22)_
 - [peakoss/tenken](https://github.com/peakoss/tenken) — Security and architecture linter for Go, aimed at Laravel Go apps, that runs as a test and flags missing authorization, mass assignment, exposed secrets and weak cryptography. _(Added 2026-12-22)_
+- [Revengesuzuki/rsGuard](https://github.com/Revengesuzuki/rsGuard) — Finds and hides malware posted as fake "fixes" in GitHub issues, PRs and discussions (fake PowerShell commands, password-protected archives, phishing and prompt injection) via GitHub Action, browser extension or CLI without external AI keys. _(Added 2026-12-23)_
 
 ## Reverse Engineering & Hardware / RF
 
@@ -60,3 +62,4 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 
 - [tyeurada/edrEvasionWorkshop](https://github.com/tyeurada/edrEvasionWorkshop) — Workshop materials for "Step-by-Step Malware Development: Evading EDR from Loaders to the Kernel" (DEF CON 34 and BSidesLV 2026). _(Added 2026-12-17)_
 - [darrylmacleod/ai-security-fundamentals](https://github.com/darrylmacleod/ai-security-fundamentals) — Offline study and reference app for AI security, governance, risk and audit certifications, covering the OWASP Top 10 lists for LLMs and agentic applications. _(Added 2026-12-21)_
+- [muellerberndt/awesome-ai-security](https://github.com/muellerberndt/awesome-ai-security) — Curated, annotated list of AI security resources covering prompt injection, adversarial ML, model privacy, AI red teaming and AI-assisted offensive/defensive work. _(Added 2026-12-23)_
