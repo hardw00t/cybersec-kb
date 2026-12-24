@@ -26,6 +26,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [Gabson0x/offsec-browser](https://github.com/Gabson0x/offsec-browser) — Chrome/Chromium MCP server that lets an AI agent drive a real browser for runtime proof-of-concept testing: request tampering, cookie control, request replay and XSS reflection probes. _(Added 2026-12-22)_
 - [Tbench-AI/redbox](https://github.com/Tbench-AI/redbox) — MCP security firewall and tool-definition lockfile (redbox.lock) for coding agents, with a SARIF scanner and an 8-vector sandbox red-team benchmark. _(Added 2026-12-22)_
 - [specular-org/Specular](https://github.com/specular-org/Specular) — Agentic bug-finding tool that scales TLA+ formal specifications to uncover deep bugs in systems code (arXiv:2607.25333), with recent IronTLA support. _(Added 2026-12-23)_
+- [AgentFlick/agentflick](https://github.com/AgentFlick/agentflick) — Network shield (Relay, Gate, Sensor) for AI agents that limits prompt-injection data exfiltration at the TLS-header/traffic layer without decrypting TLS by default. _(Added 2026-12-24)_
 
 ## Offensive Security & Exploitation
 
@@ -35,6 +36,8 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [x86byte/HostFall](https://github.com/x86byte/HostFall) — Public guest-to-host VM escape PoC against stock QEMU 10.2.1 on Ubuntu 26.04.1, chaining CVE-2026-18204, CVE-2026-144214 and a virtio-gpu reset use-after-free. _(Added 2026-12-20)_
 - [MaherAzzouzi/apple-altitude-0](https://github.com/MaherAzzouzi/apple-altitude-0) — macOS local privilege escalation exploit for CVE-2026-112445, a permissions issue fixed in macOS Golden Gate 27.2, Sequoia 15.8.4 and Tahoe 26.7.4. _(Added 2026-12-21)_
 - [openhackai/OpenHack](https://github.com/openhackai/OpenHack) — Local AI pentest harness that reviews source code and pentests authorized web apps in a Docker sandbox, with a second agent verifying each finding. _(Added 2026-12-22)_
+- [AlexLinov/RCG-Relay](https://github.com/AlexLinov/RCG-Relay) — Standalone Beacon Object File (BOF) that relays NTLMv2 authentication from Remote Credential Guard sessions through TSSSP/RDPEAR to an HTTP relay listener. _(Added 2026-12-24)_
+- [acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015) — Go MITM PoC for Apple's BoringSSL leaf-certificate validation bypass (CVE-2026-114015). _(Added 2026-12-24)_
 
 ## Detection, Defense & Hardening
 
@@ -45,6 +48,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [skyhook-io/redact](https://github.com/skyhook-io/redact) — Go library and CLI that redacts passwords, API keys and tokens from logs, JSON and Kubernetes YAML before they reach an AI agent or a ticket. _(Added 2026-12-22)_
 - [peakoss/tenken](https://github.com/peakoss/tenken) — Security and architecture linter for Go, aimed at Laravel Go apps, that runs as a test and flags missing authorization, mass assignment, exposed secrets and weak cryptography. _(Added 2026-12-22)_
 - [Revengesuzuki/rsGuard](https://github.com/Revengesuzuki/rsGuard) — Finds and hides malware posted as fake "fixes" in GitHub issues, PRs and discussions (fake PowerShell commands, password-protected archives, phishing and prompt injection) via GitHub Action, browser extension or CLI without external AI keys. _(Added 2026-12-23)_
+- [Alameen1433/canary-lite](https://github.com/Alameen1433/canary-lite) — Minimal self-hosted canary token server written in Rust. _(Added 2026-12-24)_
 
 ## Reverse Engineering & Hardware / RF
 
@@ -52,6 +56,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [bl4ckr0ss3/emu-mcp](https://github.com/bl4ckr0ss3/emu-mcp) — MCP server for dynamic CPU emulation and tracing with Unicorn, Capstone, LIEF and an IDA Pro bridge, aimed at malware unpacking and reverse engineering. _(Added 2026-12-20)_
 - [ESP-DECT/esp-dect](https://github.com/ESP-DECT/esp-dect) — DECT base station implemented on a $5 ESP32-S3 by driving its Wi-Fi radio as an SDR; a cordless handset can register and place calls. Experimental and not type-approved. _(Added 2026-12-21)_
 - [zhiyi7/bluekey](https://github.com/zhiyi7/bluekey) — Open-source hardware security key compatible with YubiKey 5C, built on an ESP32-S3 or RP2350, supporting passkeys, U2F, TOTP, PIV/OpenPGP and USB OTP. _(Added 2026-12-22)_
+- [kaboom748/ESP8266-ZigBee](https://github.com/kaboom748/ESP8266-ZigBee) — Bidirectional IEEE 802.15.4 ZigBee device and scanner on an ESP8266 using direct I/Q injection and software O-QPSK/DSSS demodulation with no extra RF hardware. _(Added 2026-12-24)_
 
 ## Threat Intel & IOCs
 
