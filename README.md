@@ -27,6 +27,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [Tbench-AI/redbox](https://github.com/Tbench-AI/redbox) — MCP security firewall and tool-definition lockfile (redbox.lock) for coding agents, with a SARIF scanner and an 8-vector sandbox red-team benchmark. _(Added 2026-12-22)_
 - [specular-org/Specular](https://github.com/specular-org/Specular) — Agentic bug-finding tool that scales TLA+ formal specifications to uncover deep bugs in systems code (arXiv:2607.25333), with recent IronTLA support. _(Added 2026-12-23)_
 - [AgentFlick/agentflick](https://github.com/AgentFlick/agentflick) — Network shield (Relay, Gate, Sensor) for AI agents that limits prompt-injection data exfiltration at the TLS-header/traffic layer without decrypting TLS by default. _(Added 2026-12-24)_
+- [abdelrahmanwesamgad/agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit) — Read-only, zero-dependency Rust scanner that audits cloned repositories for hidden auto-run tasks, hooks, risky MCP servers, agent permissions, and exposed keys before opening them in an IDE or coding agent. _(Added 2026-12-25)_
 
 ## Offensive Security & Exploitation
 
@@ -49,6 +50,8 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [peakoss/tenken](https://github.com/peakoss/tenken) — Security and architecture linter for Go, aimed at Laravel Go apps, that runs as a test and flags missing authorization, mass assignment, exposed secrets and weak cryptography. _(Added 2026-12-22)_
 - [Revengesuzuki/rsGuard](https://github.com/Revengesuzuki/rsGuard) — Finds and hides malware posted as fake "fixes" in GitHub issues, PRs and discussions (fake PowerShell commands, password-protected archives, phishing and prompt injection) via GitHub Action, browser extension or CLI without external AI keys. _(Added 2026-12-23)_
 - [Alameen1433/canary-lite](https://github.com/Alameen1433/canary-lite) — Minimal self-hosted canary token server written in Rust. _(Added 2026-12-24)_
+- [divergentlabsxyz/alderson](https://github.com/divergentlabsxyz/alderson) — Self-hosted Rust + ONNX streaming security sidecar for Envoy, CloudTrail, host, and AI-agent telemetry. _(Added 2026-12-25)_
+- [iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix) — Backport of the CVE-2026-114015 BoringSSL leaf-certificate validation fix for older iOS/iPadOS versions (12.0–27.3). _(Added 2026-12-25)_
 
 ## Reverse Engineering & Hardware / RF
 
@@ -57,6 +60,8 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [ESP-DECT/esp-dect](https://github.com/ESP-DECT/esp-dect) — DECT base station implemented on a $5 ESP32-S3 by driving its Wi-Fi radio as an SDR; a cordless handset can register and place calls. Experimental and not type-approved. _(Added 2026-12-21)_
 - [zhiyi7/bluekey](https://github.com/zhiyi7/bluekey) — Open-source hardware security key compatible with YubiKey 5C, built on an ESP32-S3 or RP2350, supporting passkeys, U2F, TOTP, PIV/OpenPGP and USB OTP. _(Added 2026-12-22)_
 - [kaboom748/ESP8266-ZigBee](https://github.com/kaboom748/ESP8266-ZigBee) — Bidirectional IEEE 802.15.4 ZigBee device and scanner on an ESP8266 using direct I/Q injection and software O-QPSK/DSSS demodulation with no extra RF hardware. _(Added 2026-12-24)_
+- [sai2fast/zword](https://github.com/sai2fast/zword) — Rust-based reverse engineering engine built for AI agents with native MCP, instruction-backed pseudocode, and execution-based validation of decompiled functions. _(Added 2026-12-25)_
+- [morluto/rea](https://github.com/morluto/rea) — Reverse Engineer Anything: AI-assisted reverse engineering toolkit for analyzing app behavior down to native binaries, with plugins for coding agents. _(Added 2026-12-25)_
 
 ## Threat Intel & IOCs
 
