@@ -28,6 +28,8 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [specular-org/Specular](https://github.com/specular-org/Specular) — Agentic bug-finding tool that scales TLA+ formal specifications to uncover deep bugs in systems code (arXiv:2607.25333), with recent IronTLA support. _(Added 2026-12-23)_
 - [AgentFlick/agentflick](https://github.com/AgentFlick/agentflick) — Network shield (Relay, Gate, Sensor) for AI agents that limits prompt-injection data exfiltration at the TLS-header/traffic layer without decrypting TLS by default. _(Added 2026-12-24)_
 - [abdelrahmanwesamgad/agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit) — Read-only, zero-dependency Rust scanner that audits cloned repositories for hidden auto-run tasks, hooks, risky MCP servers, agent permissions, and exposed keys before opening them in an IDE or coding agent. _(Added 2026-12-25)_
+- [pydantic/monty](https://github.com/pydantic/monty) — Rust-based secure Python sandbox for AI-generated code with no filesystem, environment, or network access and sub-millisecond pool startup. _(Added 2026-12-26)_
+- [skillshield-hq/skillshield](https://github.com/skillshield-hq/skillshield) — Local-first security scanner for AI agent skills and MCP tool listings that flags prompt-injection, data-exfiltration, and malicious-payload patterns before installation. _(Added 2026-12-26)_
 
 ## Offensive Security & Exploitation
 
@@ -39,6 +41,8 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [openhackai/OpenHack](https://github.com/openhackai/OpenHack) — Local AI pentest harness that reviews source code and pentests authorized web apps in a Docker sandbox, with a second agent verifying each finding. _(Added 2026-12-22)_
 - [AlexLinov/RCG-Relay](https://github.com/AlexLinov/RCG-Relay) — Standalone Beacon Object File (BOF) that relays NTLMv2 authentication from Remote Credential Guard sessions through TSSSP/RDPEAR to an HTTP relay listener. _(Added 2026-12-24)_
 - [acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015) — Go MITM PoC for Apple's BoringSSL leaf-certificate validation bypass (CVE-2026-114015). _(Added 2026-12-24)_
+- [acheong08/vllm-rce](https://github.com/acheong08/vllm-rce) — Zero-day RCE PoC targeting vLLM v0.35.0 (`vllm-openai-cpu`) via a silently patched upstream FFmpeg 9.0.2 vulnerability still shipped in the OpenCV wheel. _(Added 2026-12-26)_
+- [Andrew-dll/galberik-userland-2.0](https://github.com/Andrew-dll/galberik-userland-2.0) — PS5 firmware 13.60–14.42 WebKit userland exploit (UAF to clean-return ROP PoC). _(Added 2026-12-26)_
 
 ## Detection, Defense & Hardening
 
@@ -52,6 +56,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [Alameen1433/canary-lite](https://github.com/Alameen1433/canary-lite) — Minimal self-hosted canary token server written in Rust. _(Added 2026-12-24)_
 - [divergentlabsxyz/alderson](https://github.com/divergentlabsxyz/alderson) — Self-hosted Rust + ONNX streaming security sidecar for Envoy, CloudTrail, host, and AI-agent telemetry. _(Added 2026-12-25)_
 - [iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix) — Backport of the CVE-2026-114015 BoringSSL leaf-certificate validation fix for older iOS/iPadOS versions (12.0–27.3). _(Added 2026-12-25)_
+- [vzdr/cantic-maze](https://github.com/vzdr/cantic-maze) — Active-defense deception middleware (Next.js, Express, Cloudflare Workers, PHP, and container proxy) that silently strips sessions from probing attackers and diverts them into a synthetic decoy environment. _(Added 2026-12-26)_
 
 ## Reverse Engineering & Hardware / RF
 
@@ -62,6 +67,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [kaboom748/ESP8266-ZigBee](https://github.com/kaboom748/ESP8266-ZigBee) — Bidirectional IEEE 802.15.4 ZigBee device and scanner on an ESP8266 using direct I/Q injection and software O-QPSK/DSSS demodulation with no extra RF hardware. _(Added 2026-12-24)_
 - [sai2fast/zword](https://github.com/sai2fast/zword) — Rust-based reverse engineering engine built for AI agents with native MCP, instruction-backed pseudocode, and execution-based validation of decompiled functions. _(Added 2026-12-25)_
 - [morluto/rea](https://github.com/morluto/rea) — Reverse Engineer Anything: AI-assisted reverse engineering toolkit for analyzing app behavior down to native binaries, with plugins for coding agents. _(Added 2026-12-25)_
+- [EynaExp/reva](https://github.com/EynaExp/reva) — Self-hosted reverse engineering workbench combining an AI analyst, per-file Docker sandboxes, and the REA MCP toolchain. _(Added 2026-12-26)_
 
 ## Threat Intel & IOCs
 
