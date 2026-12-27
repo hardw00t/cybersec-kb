@@ -30,6 +30,9 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [abdelrahmanwesamgad/agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit) — Read-only, zero-dependency Rust scanner that audits cloned repositories for hidden auto-run tasks, hooks, risky MCP servers, agent permissions, and exposed keys before opening them in an IDE or coding agent. _(Added 2026-12-25)_
 - [pydantic/monty](https://github.com/pydantic/monty) — Rust-based secure Python sandbox for AI-generated code with no filesystem, environment, or network access and sub-millisecond pool startup. _(Added 2026-12-26)_
 - [skillshield-hq/skillshield](https://github.com/skillshield-hq/skillshield) — Local-first security scanner for AI agent skills and MCP tool listings that flags prompt-injection, data-exfiltration, and malicious-payload patterns before installation. _(Added 2026-12-26)_
+- [S3096/tricut](https://github.com/S3096/tricut) — Single-binary Go auditor and runtime firewall that detects secret leaks and hijacked tool calls in AI coding agents and MCP servers. _(Added 2026-12-27)_
+- [0xkernveil/BloodTriage](https://github.com/0xkernveil/BloodTriage) — Preflight scanner that inspects AI model packages (Hugging Face, Ollama, GGUF, Safetensors) and release binaries before you pull or run them. _(Added 2026-12-27)_
+- [ahmtbrt07/chrome-uaf-hunter](https://github.com/ahmtbrt07/chrome-uaf-hunter) — AI-driven five-layer pipeline (CVE pattern analysis, static scanning, fuzzing, ASan validation) for hunting use-after-free bugs in Chromium. _(Added 2026-12-27)_
 
 ## Offensive Security & Exploitation
 
@@ -43,6 +46,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015) — Go MITM PoC for Apple's BoringSSL leaf-certificate validation bypass (CVE-2026-114015). _(Added 2026-12-24)_
 - [acheong08/vllm-rce](https://github.com/acheong08/vllm-rce) — Zero-day RCE PoC targeting vLLM v0.35.0 (`vllm-openai-cpu`) via a silently patched upstream FFmpeg 9.0.2 vulnerability still shipped in the OpenCV wheel. _(Added 2026-12-26)_
 - [Andrew-dll/galberik-userland-2.0](https://github.com/Andrew-dll/galberik-userland-2.0) — PS5 firmware 13.60–14.42 WebKit userland exploit (UAF to clean-return ROP PoC). _(Added 2026-12-26)_
+- [3j27/sl0pra1n](https://github.com/3j27/sl0pra1n) — iOS 27.0 Safari exploit chain PoC (WebKit UAF to fakeobj/addrof, arbitrary read/write and native calls) with a detailed research write-up. _(Added 2026-12-27)_
 
 ## Detection, Defense & Hardening
 
@@ -68,6 +72,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [sai2fast/zword](https://github.com/sai2fast/zword) — Rust-based reverse engineering engine built for AI agents with native MCP, instruction-backed pseudocode, and execution-based validation of decompiled functions. _(Added 2026-12-25)_
 - [morluto/rea](https://github.com/morluto/rea) — Reverse Engineer Anything: AI-assisted reverse engineering toolkit for analyzing app behavior down to native binaries, with plugins for coding agents. _(Added 2026-12-25)_
 - [EynaExp/reva](https://github.com/EynaExp/reva) — Self-hosted reverse engineering workbench combining an AI analyst, per-file Docker sandboxes, and the REA MCP toolchain. _(Added 2026-12-26)_
+- [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) — iOS customization toolbox ported to an ANE kernel read/write exploit (iOS 27.0 RC), with data-only post-exploitation sandbox and VFS techniques. _(Added 2026-12-27)_
 
 ## Threat Intel & IOCs
 
