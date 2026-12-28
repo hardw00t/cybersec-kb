@@ -33,6 +33,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [S3096/tricut](https://github.com/S3096/tricut) — Single-binary Go auditor and runtime firewall that detects secret leaks and hijacked tool calls in AI coding agents and MCP servers. _(Added 2026-12-27)_
 - [0xkernveil/BloodTriage](https://github.com/0xkernveil/BloodTriage) — Preflight scanner that inspects AI model packages (Hugging Face, Ollama, GGUF, Safetensors) and release binaries before you pull or run them. _(Added 2026-12-27)_
 - [ahmtbrt07/chrome-uaf-hunter](https://github.com/ahmtbrt07/chrome-uaf-hunter) — AI-driven five-layer pipeline (CVE pattern analysis, static scanning, fuzzing, ASan validation) for hunting use-after-free bugs in Chromium. _(Added 2026-12-27)_
+- [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) — Cisco AI Defense scanner for AI agent skills that checks for hidden instructions, prompt injection, data exfiltration and malicious code patterns before install. _(Added 2026-12-28)_
 
 ## Offensive Security & Exploitation
 
