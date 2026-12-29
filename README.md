@@ -34,6 +34,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [0xkernveil/BloodTriage](https://github.com/0xkernveil/BloodTriage) — Preflight scanner that inspects AI model packages (Hugging Face, Ollama, GGUF, Safetensors) and release binaries before you pull or run them. _(Added 2026-12-27)_
 - [ahmtbrt07/chrome-uaf-hunter](https://github.com/ahmtbrt07/chrome-uaf-hunter) — AI-driven five-layer pipeline (CVE pattern analysis, static scanning, fuzzing, ASan validation) for hunting use-after-free bugs in Chromium. _(Added 2026-12-27)_
 - [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) — Cisco AI Defense scanner for AI agent skills that checks for hidden instructions, prompt injection, data exfiltration and malicious code patterns before install. _(Added 2026-12-28)_
+- [NVIDIA/garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner with probes for prompt injection, jailbreaks, data leakage and more. _(Added 2026-12-29)_
 
 ## Offensive Security & Exploitation
 
@@ -48,6 +49,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [acheong08/vllm-rce](https://github.com/acheong08/vllm-rce) — Zero-day RCE PoC targeting vLLM v0.35.0 (`vllm-openai-cpu`) via a silently patched upstream FFmpeg 9.0.2 vulnerability still shipped in the OpenCV wheel. _(Added 2026-12-26)_
 - [Andrew-dll/galberik-userland-2.0](https://github.com/Andrew-dll/galberik-userland-2.0) — PS5 firmware 13.60–14.42 WebKit userland exploit (UAF to clean-return ROP PoC). _(Added 2026-12-26)_
 - [3j27/sl0pra1n](https://github.com/3j27/sl0pra1n) — iOS 27.0 Safari exploit chain PoC (WebKit UAF to fakeobj/addrof, arbitrary read/write and native calls) with a detailed research write-up. _(Added 2026-12-27)_
+- [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) — AI web app/API pentester that reads source, attacks the running app and reports only findings proven with a working exploit. _(Added 2026-12-29)_
 
 ## Detection, Defense & Hardening
 
