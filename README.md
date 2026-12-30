@@ -35,6 +35,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [ahmtbrt07/chrome-uaf-hunter](https://github.com/ahmtbrt07/chrome-uaf-hunter) — AI-driven five-layer pipeline (CVE pattern analysis, static scanning, fuzzing, ASan validation) for hunting use-after-free bugs in Chromium. _(Added 2026-12-27)_
 - [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) — Cisco AI Defense scanner for AI agent skills that checks for hidden instructions, prompt injection, data exfiltration and malicious code patterns before install. _(Added 2026-12-28)_
 - [NVIDIA/garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner with probes for prompt injection, jailbreaks, data leakage and more. _(Added 2026-12-29)_
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — Cloudflare's coding-agent skill for multi-phase security audits (threat model, attack paths, sandboxed double verification) with machine-readable findings. _(Added 2026-12-30)_
 
 ## Offensive Security & Exploitation
 
@@ -50,6 +51,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [Andrew-dll/galberik-userland-2.0](https://github.com/Andrew-dll/galberik-userland-2.0) — PS5 firmware 13.60–14.42 WebKit userland exploit (UAF to clean-return ROP PoC). _(Added 2026-12-26)_
 - [3j27/sl0pra1n](https://github.com/3j27/sl0pra1n) — iOS 27.0 Safari exploit chain PoC (WebKit UAF to fakeobj/addrof, arbitrary read/write and native calls) with a detailed research write-up. _(Added 2026-12-27)_
 - [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) — AI web app/API pentester that reads source, attacks the running app and reports only findings proven with a working exploit. _(Added 2026-12-29)_
+- [Keller-EC/HyperVHound](https://github.com/Keller-EC/HyperVHound) — Read-only BloodHound collector for Hyper-V that maps who controls the hosts running domain controllers, exposing DC-takeover paths that standard AD collection misses. _(Added 2026-12-30)_
 
 ## Detection, Defense & Hardening
 
@@ -64,6 +66,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [divergentlabsxyz/alderson](https://github.com/divergentlabsxyz/alderson) — Self-hosted Rust + ONNX streaming security sidecar for Envoy, CloudTrail, host, and AI-agent telemetry. _(Added 2026-12-25)_
 - [iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix) — Backport of the CVE-2026-114015 BoringSSL leaf-certificate validation fix for older iOS/iPadOS versions (12.0–27.3). _(Added 2026-12-25)_
 - [vzdr/cantic-maze](https://github.com/vzdr/cantic-maze) — Active-defense deception middleware (Next.js, Express, Cloudflare Workers, PHP, and container proxy) that silently strips sessions from probing attackers and diverts them into a synthetic decoy environment. _(Added 2026-12-26)_
+- [ul0gic/glibc-cve-2026-136270](https://github.com/ul0gic/glibc-cve-2026-136270) — Read-only checker for the glibc OUTPUT_CHARSET local-root bug (CVE-2026-136270), locally or across hosts over SSH, with YARA rules and a safe PoC. _(Added 2026-12-30)_
 
 ## Reverse Engineering & Hardware / RF
 
