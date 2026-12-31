@@ -36,6 +36,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) — Cisco AI Defense scanner for AI agent skills that checks for hidden instructions, prompt injection, data exfiltration and malicious code patterns before install. _(Added 2026-12-28)_
 - [NVIDIA/garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner with probes for prompt injection, jailbreaks, data leakage and more. _(Added 2026-12-29)_
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — Cloudflare's coding-agent skill for multi-phase security audits (threat model, attack paths, sandboxed double verification) with machine-readable findings. _(Added 2026-12-30)_
+- [ProjectDMX/BigRabbit](https://github.com/ProjectDMX/BigRabbit) — Local multi-agent inference engine for consumer GPUs with built-in white-box safety monitoring that pauses flagged tool calls (e.g., prompt-injected actions) for approval. _(Added 2026-12-31)_
 
 ## Offensive Security & Exploitation
 
@@ -52,6 +53,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [3j27/sl0pra1n](https://github.com/3j27/sl0pra1n) — iOS 27.0 Safari exploit chain PoC (WebKit UAF to fakeobj/addrof, arbitrary read/write and native calls) with a detailed research write-up. _(Added 2026-12-27)_
 - [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) — AI web app/API pentester that reads source, attacks the running app and reports only findings proven with a working exploit. _(Added 2026-12-29)_
 - [Keller-EC/HyperVHound](https://github.com/Keller-EC/HyperVHound) — Read-only BloodHound collector for Hyper-V that maps who controls the hosts running domain controllers, exposing DC-takeover paths that standard AD collection misses. _(Added 2026-12-30)_
+- [oz9un/CVE-2026-136270](https://github.com/oz9un/CVE-2026-136270) — Local root exploit kit for the glibc OUTPUT_CHARSET / UTF-7 gettext bug (GLIBC-SA-2026-0033), tested across 16 x86_64 distro profiles. _(Added 2026-12-31)_
 
 ## Detection, Defense & Hardening
 
