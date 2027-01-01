@@ -69,6 +69,8 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix) — Backport of the CVE-2026-114015 BoringSSL leaf-certificate validation fix for older iOS/iPadOS versions (12.0–27.3). _(Added 2026-12-25)_
 - [vzdr/cantic-maze](https://github.com/vzdr/cantic-maze) — Active-defense deception middleware (Next.js, Express, Cloudflare Workers, PHP, and container proxy) that silently strips sessions from probing attackers and diverts them into a synthetic decoy environment. _(Added 2026-12-26)_
 - [ul0gic/glibc-cve-2026-136270](https://github.com/ul0gic/glibc-cve-2026-136270) — Read-only checker for the glibc OUTPUT_CHARSET local-root bug (CVE-2026-136270), locally or across hosts over SSH, with YARA rules and a safe PoC. _(Added 2026-12-30)_
+- [kkmookhey/outpace](https://github.com/kkmookhey/outpace) — Indicator feed, offline log scanner and agent skills for finding and investigating AI-orchestrated, machine-speed intrusions. _(Added 2027-01-01)_
+- [JoasASantos/Stop-Artex-Against](https://github.com/JoasASantos/Stop-Artex-Against) — Open defences against agentic offensive frameworks (ARTEX, PentAGI, HexStrike and similar): detections, edge configs, decoys, containment and response guides. _(Added 2027-01-01)_
 
 ## Reverse Engineering & Hardware / RF
 
@@ -81,6 +83,8 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [morluto/rea](https://github.com/morluto/rea) — Reverse Engineer Anything: AI-assisted reverse engineering toolkit for analyzing app behavior down to native binaries, with plugins for coding agents. _(Added 2026-12-25)_
 - [EynaExp/reva](https://github.com/EynaExp/reva) — Self-hosted reverse engineering workbench combining an AI analyst, per-file Docker sandboxes, and the REA MCP toolchain. _(Added 2026-12-26)_
 - [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) — iOS customization toolbox ported to an ANE kernel read/write exploit (iOS 27.0 RC), with data-only post-exploitation sandbox and VFS techniques. _(Added 2026-12-27)_
+- [0x90sh/pretend](https://github.com/0x90sh/pretend) — Record-and-rewind emulator for Windows/Linux programs, kernel drivers and firmware, built for agent-driven reverse engineering. _(Added 2027-01-01)_
+- [Foadsf/binspec](https://github.com/Foadsf/binspec) — Deterministic RE CLI that turns a binary into a specification (SysML v2, PlantUML, Mermaid, SARIF, JSON or pseudocode). _(Added 2027-01-01)_
 
 ## Threat Intel & IOCs
 
@@ -92,3 +96,5 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [tyeurada/edrEvasionWorkshop](https://github.com/tyeurada/edrEvasionWorkshop) — Workshop materials for "Step-by-Step Malware Development: Evading EDR from Loaders to the Kernel" (DEF CON 34 and BSidesLV 2026). _(Added 2026-12-17)_
 - [darrylmacleod/ai-security-fundamentals](https://github.com/darrylmacleod/ai-security-fundamentals) — Offline study and reference app for AI security, governance, risk and audit certifications, covering the OWASP Top 10 lists for LLMs and agentic applications. _(Added 2026-12-21)_
 - [muellerberndt/awesome-ai-security](https://github.com/muellerberndt/awesome-ai-security) — Curated, annotated list of AI security resources covering prompt injection, adversarial ML, model privacy, AI red teaming and AI-assisted offensive/defensive work. _(Added 2026-12-23)_
+- [haccer/hacking-lab](https://github.com/haccer/hacking-lab) — Build a hacking lab on Ubuntu/Debian/WSL instead of Kali, with 90+ curated bug bounty, pentest and red-team tools. _(Added 2027-01-01)_
+
