@@ -54,6 +54,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) — AI web app/API pentester that reads source, attacks the running app and reports only findings proven with a working exploit. _(Added 2026-12-29)_
 - [Keller-EC/HyperVHound](https://github.com/Keller-EC/HyperVHound) — Read-only BloodHound collector for Hyper-V that maps who controls the hosts running domain controllers, exposing DC-takeover paths that standard AD collection misses. _(Added 2026-12-30)_
 - [oz9un/CVE-2026-136270](https://github.com/oz9un/CVE-2026-136270) — Local root exploit kit for the glibc OUTPUT_CHARSET / UTF-7 gettext bug (GLIBC-SA-2026-0033), tested across 16 x86_64 distro profiles. _(Added 2026-12-31)_
+- [mikedesu/berserker](https://github.com/mikedesu/berserker) — Rust, provider-agnostic autonomous agent harness for authorized bug-bounty hunting and security testing with local or cloud LLMs, built for long unattended runs with redaction and safety gates. _(Added 2027-01-02)_
 
 ## Detection, Defense & Hardening
 
@@ -85,6 +86,7 @@ A curated knowledge base of cybersecurity, offensive security, defense, and AI s
 - [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) — iOS customization toolbox ported to an ANE kernel read/write exploit (iOS 27.0 RC), with data-only post-exploitation sandbox and VFS techniques. _(Added 2026-12-27)_
 - [0x90sh/pretend](https://github.com/0x90sh/pretend) — Record-and-rewind emulator for Windows/Linux programs, kernel drivers and firmware, built for agent-driven reverse engineering. _(Added 2027-01-01)_
 - [Foadsf/binspec](https://github.com/Foadsf/binspec) — Deterministic RE CLI that turns a binary into a specification (SysML v2, PlantUML, Mermaid, SARIF, JSON or pseudocode). _(Added 2027-01-01)_
+- [Bruce-Ming/tesla-infoz-usb-lvm-root](https://github.com/Bruce-Ming/tesla-infoz-usb-lvm-root) — Tesla INFOZ (AMD Ryzen) infotainment root research via USB LVM2 physical-volume privilege escalation, with image-building tooling and on-vehicle evidence. _(Added 2027-01-02)_
 
 ## Threat Intel & IOCs
 
